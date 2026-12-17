@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Keshav Dev Vashishtha</title>
-<meta name="claude:search" content="A personal portfolio website for an engineering student who builds AI agents and retrieval systems. Visitors see a "hello, my name is" intro with a scrolling LED badge, then a looping demo of three projects, including an animated lesson, a switch between AI / ML and software engineering views, project case studies with key metrics, skills, education and contact links. Monochrome editorial look like a black-and-white photography portfolio cover, with a grainy black background, large serif headings, script accents and white-framed panels.">
+<meta name="claude:search" content="A personal portfolio website for an engineering student who builds AI agents and retrieval systems. Visitors see a &quot;hello, my name is&quot; intro with a scrolling LED badge, then a looping demo in which a team of agents solves a question, catches its own mistake and fixes it, a switch between AI / ML and software engineering views, project case studies with key metrics, skills, education and contact links. Monochrome editorial look like a black-and-white photography portfolio cover, with a grainy black background, large serif headings, script accents and white-framed panels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Mrs+Saint+Delafield&family=Inter:wght@300;400;500;600;800&family=Doto:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -110,7 +110,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .fig .rows li.ok b{color:#fff}.fig .rows li.bad{background:#262626;color:#fff}.fig .rows li.bad b{color:#fff}
 .fig .note{font-size:10.5px;color:#a8a8a8;min-height:28px}
 .fig .tag{align-self:flex-start;border:1px solid #fff;color:#fff;padding:1px 6px;font-size:10.5px;opacity:0;transition:.4s}.fig .tag.on{opacity:1}
-.fig .rm{display:grid;grid-template-columns:3.2em minmax(0,1fr) 2.6em;gap:4px 8px;align-items:center;font-size:11px;color:#d6d6d6}
+.fig .rm{display:grid;grid-template-columns:4em minmax(0,1fr) 2.6em;gap:4px 8px;align-items:center;font-size:11px;color:#d6d6d6}
 .fig .rm div{height:4px;background:#262626}.fig .rm div i{display:block;height:100%;width:0;background:#8a8a87;transition:width 1s ease}.fig .rm div i.w{background:#fff}
 .fig .rm b{font-weight:500;color:#fff;text-align:right}
 .fig .pk{display:flex;gap:5px}.fig .pk span{flex:1;aspect-ratio:2/3;max-height:46px;background:linear-gradient(160deg,#3a3a3a,#161616);border:1px solid #333;font-size:10px;color:#d6d6d6;display:flex;align-items:flex-end;padding:3px;opacity:0;transform:translateY(6px);transition:.4s}.fig .pk span.on{opacity:1;transform:none}
@@ -126,7 +126,7 @@ html[data-view=ai] [data-v=sde],html[data-view=sde] [data-v=ai]{display:none!imp
 .fig .term b{color:#fff;font-weight:600}
 .gantt{display:grid;gap:5px}
 .gr{display:grid;grid-template-columns:4.4em minmax(0,1fr);white-space:nowrap;align-items:center;gap:6px;font:10.5px ui-monospace,Menlo,Consolas,monospace;color:#a8a8a8}
-.gr>div{display:flex;height:22px;border:1px solid #262626}
+.gr>div{display:flex;height:27px;border:1px solid #262626}
 .gr>div i{display:grid;place-items:center;font:600 10px Inter,sans-serif;font-style:normal;overflow:hidden;animation:gin .35s ease both;border-right:1px solid #000}
 @keyframes gin{from{clip-path:inset(0 100% 0 0)}}
 .cmp{display:grid;gap:4px}
@@ -138,13 +138,38 @@ html[data-view=ai] [data-v=sde],html[data-view=sde] [data-v=ai]{display:none!imp
 .tall .clog{flex:1}
 .tall .rideinfo{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr);gap:8px;border-top:1px solid #222;padding-top:10px}
 .rideinfo div b{display:block;font:400 15px/1.2 "Playfair Display",serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rideinfo div span{font-size:10.5px;color:#a8a8a8}
-.clog{list-style:none;margin:0;padding:0;font:10.5px/1.5 ui-monospace,Menlo,Consolas,monospace;min-height:6em;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.clog{list-style:none;margin:0;padding:0;font:10.5px/1.65 ui-monospace,Menlo,Consolas,monospace;min-height:10.2em;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
 .clog li{color:#d6d6d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:gin .3s ease both}
 .clog li b{color:#fff}.clog li em{color:#8f8f8f;font-style:normal}
 .sig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 14px}
 .sig div{display:grid;grid-template-columns:4.6em minmax(0,1fr);align-items:center;gap:6px;font-size:10.5px;color:#a8a8a8}
 .sig p{margin:0;height:4px;background:#262626}.sig i{display:block;height:100%;width:0;background:#fff;transition:width .6s ease}
 .wsc b{display:block;font:400 34px/1 "Playfair Display",serif;color:#fff}.wsc span{font-size:11px;color:#a8a8a8}
+.fig .team{flex:none;height:auto;min-height:0;aspect-ratio:300/178}
+.team .ed{stroke:#3a3a3a;stroke-width:1;transition:stroke .25s}.team .ed.on{stroke:#fff;stroke-width:1.6}
+.team .ag rect{fill:#000;stroke:#4a4a4a;transition:fill .25s,stroke .25s}.team .ag text{fill:#c9c9c9;font:500 11px Inter,sans-serif;text-anchor:middle;transition:fill .25s}
+.team .ag.on rect{fill:#fff;stroke:#fff}.team .ag.on text{fill:#000}
+.team .ag.no rect{stroke:#fff;stroke-dasharray:3 2}
+.steps{list-style:none;margin:0;padding:0;flex:1;min-height:160px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;font-size:11.5px;line-height:1.55}
+.steps li{display:grid;grid-template-columns:1.3em 5.8em minmax(0,1fr);gap:4px;padding:1px 4px;color:#d6d6d6;animation:gin .3s ease both}
+.steps li em{font-style:normal;color:#8f8f8f}.steps li b{font-weight:500;color:#fff}.steps li.bad{background:#2a2a2a;color:#fff}
+.tfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;border-top:1px solid #222;padding-top:9px;font-size:11px;color:#a8a8a8;min-height:34px}
+.tfoot b{color:#fff;font-weight:500}.fig .tfoot .tag{align-self:auto}
+.fig .dvs{flex:none;min-height:0;aspect-ratio:300/172}
+.perm{display:flex;flex-wrap:wrap;gap:5px;font:10.5px ui-monospace,Menlo,Consolas,monospace}
+.perm span{position:relative;border:1px solid #444;padding:1px 6px;color:#d6d6d6;transition:color .4s,border-color .4s}
+.perm span::after{content:"";position:absolute;left:3px;right:3px;top:50%;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.perm span.cut{color:#8f8f8f;border-color:#262626}.perm span.cut::after{transform:none}
+.perm .add{border-color:#fff;color:#fff;opacity:0}.perm .add::after{content:none}.perm .add.on{opacity:1}
+.fig .fa.w b{min-width:2.6em}.fig .fa.w span{min-width:3em}
+.fig .tcache{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.tcache i{height:24px;border:1px solid #5a5a5a;background:#1a1a1a;transition:background .22s,border-color .22s,transform .22s}
+.tcache i.used{background:#fff;border-color:#fff;transform:translateY(-3px)}
+.fam .bar0{align-self:start}
+.fam .term{min-height:4.8em}
+#st1{min-height:4.8em}#st2,#st3{min-height:3.2em}
+.fig .bar0{flex-wrap:wrap}
+.axis{display:flex;justify-content:space-between;margin:-2px 0 0 calc(4.4em + 6px);font:9.5px ui-monospace,Menlo,Consolas,monospace;color:#8f8f8f}
 .figfoot{display:flex;justify-content:space-between;gap:16px;margin-top:22px;font-size:13px;color:var(--mute)}
 .figfoot b{color:var(--ink);display:block;font-size:14px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.fig{transform:none}}
@@ -196,7 +221,7 @@ html[data-view=ai] [data-v=sde],html[data-view=sde] [data-v=ai]{display:none!imp
   <br><p class="hello"><b>hello,</b> <em>my name is</em><svg viewBox="0 0 40 50" aria-hidden="true"><path d="M6 4 C 30 2, 34 22, 18 24 C 8 25, 12 12, 22 18 C 30 23, 30 36, 26 46 M 20 40 L 26 47 L 33 41" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></p>
   <h1 class="nm">Keshav<span>Dev Vashishtha</span></h1>
   <div class="discw"><hr><p class="disc" id="disc"></p><hr></div>
-  <p class="sub">B.Tech, IIT Roorkee · 2024 – 2028 · 11 shipped projects</p>
+  <p class="sub">B.Tech, IIT Roorkee · 2024 – 2028 · 13 projects</p>
   <span class="vlab">View my work as</span><div class="vsw" role="group" aria-label="Choose a view"><button type="button" data-view="ai" aria-pressed="true">AI / ML engineer</button><button type="button" data-view="sde" aria-pressed="false">Software engineer</button></div><br>
   <a class="cue" href="#demo">see it work<i></i></a>
  </div>
@@ -210,61 +235,61 @@ html[data-view=ai] [data-v=sde],html[data-view=sde] [data-v=ai]{display:none!imp
   <div class="btns"><a class="btn p" href="#work">See my projects</a><a class="btn" href="https://github.com/Kingdarklord15">GitHub</a></div>
  </div>
  <div class="rv" data-v="ai">
-  <figure class="fig" aria-label="Looping demo: DoubtVision turns a physics doubt into an animated, verified lesson; Lumen answers a research question with citations; TapeRecon flags and traces a mismatch; the Netflix recommender compares RMSE and shows top picks.">
+  <figure class="fig" aria-label="Looping demo: a learned policy sends a question to a planner, researcher and coder; the critic rejects a wrong fact, the researcher looks it up again and the team reaches the right answer. DoubtVision draws and checks a physics lesson, Overscope swaps broad app permissions for a narrow one, and the Netflix recommender compares models on MAP@10.">
    <div class="main">
-    <div class="bar0"><i></i><i></i><i></i><b>DoubtVision</b>lesson player</div>
-    <div class="q" data-p="Doubt · "><span id="vq"></span><span class="cur"></span></div>
-    <div class="stage"><svg id="vsvg" viewBox="0 0 300 170" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></div>
-    <div class="eq" id="veq"><span>h(t) = ut − ½gt²</span><span>t<sub>up</sub> = u/g = t<sub>down</sub></span></div>
-    <div class="chk" id="vchk"><span>symbolic ✓</span><span>units ✓</span><span>numeric ✓</span><span>reviewer agent ✓</span></div>
+    <div class="bar0"><i></i><i></i><i></i><b>Agent Orchestrator</b>one question</div>
+    <div class="q" data-p="Task · " style="min-height:56px"><span id="tq"></span><span class="cur"></span></div>
+    <div class="stage team"><svg id="tsvg" viewBox="0 0 300 178" aria-hidden="true"></svg></div>
+    <ul class="steps" id="tlog"></ul>
+    <div class="tfoot"><span>calls <b id="tn">0</b> · cost <b id="tc">0.00</b></span><span class="tag" id="ttag">−59 · correct ✓</span></div>
+   </div>
+   <div>
+    <div class="bar0"><b>DoubtVision</b>lesson</div>
+    <div class="stage dvs"><svg id="vsvg" viewBox="0 0 300 172" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></div>
     <div class="cap" id="vcap">&nbsp;</div>
-    <div class="pl"><i></i><div><u id="vpro"></u></div><span id="vtime">0:00 / 1:12</span></div>
+    <div class="chk" id="vchk"><span>symbolic ✓</span><span>units ✓</span><span>numeric ✓</span></div>
    </div>
    <div>
-    <div class="bar0"><b>Lumen</b>research</div>
-    <div class="q" data-p="Ask · "><span id="dq"></span></div>
-    <div class="ans" id="dans"></div>
-    <div class="src" id="dsrc"><span>[1] Gao et al., 2022 · p.3</span><span>[2] RAG survey · p.7</span></div>
-    <div class="fa">Faithfulness<div><i id="dfa"></i></div><b id="dfv">–</b></div>
-   </div>
-   <div>
-    <div class="bar0"><b>TapeRecon</b>monthly tie-out</div>
-    <ul class="rows" id="drows"><li>Ending balance<b>·</b></li><li>Principal collected<b>·</b></li><li>Net losses<b>·</b></li><li>60+ days delinquent<b>·</b></li></ul>
-    <div class="note" id="dnote">&nbsp;</div>
-    <span class="tag" id="dtag">Awaiting human sign-off</span>
+    <div class="bar0"><b>Overscope</b>app access</div>
+    <div class="note" style="min-height:0">Notewell, a meeting-notes app, holds</div>
+    <div class="perm" id="operm"><span>calendar</span><span>contacts</span><span>drive</span><span class="add">calendar.events.readonly</span></div>
+    <div class="fa w"><span>Risk</span><div><i id="orisk"></i></div><b id="oval">–</b></div>
+    <div class="note" id="onote">&nbsp;</div>
+    <span class="tag" id="otag">Awaiting admin approval</span>
    </div>
    <div class="nf">
-    <div class="bar0"><b>Netflix Recommender</b>RMSE, lower is better</div>
-    <div class="rm" id="nrm"><span>SVD</span><div><i class="w" data-w="87"></i></div><b>0.961</b><span>CF</span><div><i data-w="93"></i></div><b>1.02</b><span>CF</span><div><i data-w="98"></i></div><b>1.08</b></div>
+    <div class="bar0"><b>Netflix Recommender</b>MAP@10, higher is better</div>
+    <div class="rm" id="nrm"><span>SVD</span><div><i data-w="42"></i></div><b>0.057</b><span>Old mix</span><div><i data-w="49"></i></div><b>0.066</b><span>Hybrid</span><div><i class="w" data-w="96"></i></div><b>0.130</b></div>
     <div class="pk" id="npk"><span>#1</span><span>#2</span><span>#3</span><span>#4</span><span>#5</span></div>
     <div class="nn" id="nnote">&nbsp;</div>
    </div>
   </figure>
-  <div class="figfoot"><span><b>Illustrative demo</b>all four projects, with sample content</span><span style="text-align:right"><b>Keshav Dev</b>AI · Retrieval · Agents</span></div>
+  <div class="figfoot"><span><b>Looping demo</b>a replayed agent run, then sample data from three projects</span><span style="text-align:right"><b>Keshav Dev</b>AI · Retrieval · Agents</span></div>
  </div>
  <div class="rv" data-v="sde">
-  <figure class="fig" aria-label="Looping demo: the process scheduler runs round robin on two cores and draws a Gantt chart, compares policies and passes its tests; CampusRide streams live ride events while a ride moves across a campus map; WayfareWise scores a trip on seven signals.">
+  <figure class="fig" aria-label="Looping demo: the process scheduler runs round robin on two cores, draws the Gantt chart and compares policies; CampusRide streams live ride events while a vehicle crosses the campus map; FastAlloc hands out and takes back memory blocks from a thread's own list and compares its speed with other allocators.">
    <div class="main">
     <div class="bar0"><i></i><i></i><i></i><b>Process Scheduler</b>terminal</div>
     <pre class="term" id="st1"></pre>
-    <div class="gantt"><div class="gr"><span>core 0</span><div id="sg0"></div></div><div class="gr"><span>core 1</span><div id="sg1"></div></div></div>
+    <div class="gantt"><div class="gr"><span>core 0</span><div id="sg0"></div></div><div class="gr"><span>core 1</span><div id="sg1"></div></div><div class="axis"><span>0</span><span>5</span><span>10</span><span>15</span></div></div>
     <pre class="term" id="st2"></pre>
-    <div class="cmp" id="scmp"><div><span>FCFS</span><p><i data-w="94"></i></p><b>9.4</b></div><div><span>SJF</span><p><i class="w" data-w="41"></i></p><b>4.1</b></div><div><span>RR q=4</span><p><i data-w="52"></i></p><b>5.2</b></div><div><span>MLFQ</span><p><i data-w="48"></i></p><b>4.8</b></div></div>
+    <div class="cmp" id="scmp"><div><span>FCFS</span><p><i data-w="80"></i></p><b>3.2</b></div><div><span>SRTF</span><p><i class="w" data-w="50"></i></p><b>2.0</b></div><div><span>HRRN</span><p><i data-w="65"></i></p><b>2.6</b></div><div><span>EEVDF</span><p><i data-w="85"></i></p><b>3.4</b></div></div>
     <pre class="term" id="st3"></pre>
    </div>
    <div class="tall">
     <div class="bar0"><b>CampusRide</b>live dispatch</div>
-    <svg class="cmap" viewBox="0 0 240 96" aria-hidden="true"><path d="M0 24H240M0 60H240M60 0V96M150 0V96M210 0V96" stroke="#222"/><path id="croute" d="M22 78 H60 V60 H150 V24 H214" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="22" cy="78" r="4" fill="#fff"/><text x="28" y="90" font-size="9" fill="#a8a8a8" font-family="Inter">Main Gate</text><rect x="208" y="18" width="12" height="12" fill="none" stroke="#fff"/><text x="168" y="12" font-size="9" fill="#a8a8a8" font-family="Inter">Library</text><circle id="ccar" cx="22" cy="78" r="5" fill="#000" stroke="#fff" stroke-width="2" opacity="0"/></svg>
+    <svg class="cmap" viewBox="0 0 240 190" aria-hidden="true"><path d="M0 40H240M0 96H240M0 150H240M54 0V190M128 0V190M196 0V190" stroke="#262626"/><g fill="#101010" stroke="#222"><rect x="66" y="52" width="50" height="32"/><rect x="140" y="108" width="44" height="30"/><rect x="66" y="108" width="28" height="30"/><rect x="140" y="52" width="26" height="32"/></g><path id="croute" d="M22 150 H54 V96 H128 V40 H208" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="3 4"/><circle cx="22" cy="150" r="4.5" fill="#fff"/><text x="12" y="168" font-size="10" fill="#c9c9c9" font-family="Inter">Main Gate</text><rect x="202" y="34" width="12" height="12" fill="#000" stroke="#fff"/><text x="230" y="24" text-anchor="end" font-size="10" fill="#c9c9c9" font-family="Inter">Central Library</text><circle id="ccar" cx="22" cy="150" r="6" fill="#000" stroke="#fff" stroke-width="2" opacity="0"/></svg>
     <ul class="clog" id="clog"></ul>
-    <div class="rideinfo"><div><b id="rst">–</b><span>status</span></div><div><b id="reta">–</b><span>driver ETA</span></div><div><b id="rfare">–</b><span>fare</span></div></div>
+    <div class="rideinfo"><div><b id="rst">–</b><span>status</span></div><div><b id="reta">–</b><span>ETA</span></div><div><b id="rfare">–</b><span>fare</span></div></div>
    </div>
-   <div class="nf">
-    <div class="bar0"><b>WayfareWise</b>trip match · Goa, 4 days</div>
-    <div class="sig" id="wsig"></div>
-    <div class="wsc"><b id="wsc">–</b><span>match score</span></div>
+   <div class="nf fam">
+    <div class="bar0"><b>FastAlloc</b>thread cache, 112 B class</div>
+    <div><div class="tcache" id="fcells"></div><pre class="term" id="fterm" style="margin-top:8px"></pre></div>
+    <div class="cmp" id="fcmp"><div><span>FastAlloc</span><p><i class="w" data-w="87"></i></p><b>36.6</b></div><div><span>glibc</span><p><i data-w="35"></i></p><b>14.7</b></div><div><span>jemalloc</span><p><i data-w="55"></i></p><b>23.1</b></div><div><span>mimalloc</span><p><i data-w="96"></i></p><b>40.3</b></div></div>
+    <div class="nn">Mixed sizes, 1 thread: million operations per second</div>
    </div>
   </figure>
-  <div class="figfoot"><span><b>Illustrative demo</b>Process Scheduler, CampusRide and WayfareWise, with sample content</span><span style="text-align:right"><b>Keshav Dev</b>Systems · Backend · Real-time</span></div>
+  <div class="figfoot"><span><b>Looping demo</b>real scheduler output and benchmarks, with a sample ride</span><span style="text-align:right"><b>Keshav Dev</b>Systems · Backend · Real-time</span></div>
  </div>
 </div></section>
 
@@ -397,22 +422,35 @@ footer b{color:var(--ink);font-weight:500}
 document.documentElement.classList.add('js');
 const P=[
  {n:"Process Scheduler",v:"sde",g:"https://github.com/Kingdarklord15/process-scheduler",s:"os scheduling simulator in c++20",d:"Dec 2026",t:"Systems · C++20",
-  sum:"A deterministic discrete-event simulator of OS process management and CPU scheduling: nine policies, I/O blocking, context-switch cost, multi-core work stealing, deadlock detection with Banker's avoidance and priority inheritance, plus a separate, genuinely multithreaded mode.",
-  b:["Nine policies, from FCFS, SJF and Round Robin to Priority with aging, Multilevel Queue and MLFQ, behind one IScheduler interface. Policies only rank processes and the engine owns every state change, so comparisons are fair and runs repeat bit for bit.","Multi-core with per-core queues, affinity, work stealing and load balancing; a threaded mode with one std::thread per core, a condition-variable barrier and atomics, clean under ThreadSanitizer.","Deadlock detection with matrices and wait-for graphs, recovery by termination or preemption, Banker's avoidance, and priority inheritance through chains.","222 GoogleTest cases, including hand-computed schedules and property tests that caught 3 real bugs; passes ASan + UBSan, TSan and Valgrind. Colourful CLI, interactive HTML reports and CSV/JSON export."],
-  c:["C++","OOP","Multithreading","CMake","GoogleTest","Python"],
-  cmp:{h:"4 cores, 10,000 processes: migrations",r:[["Shared ready queue","5,860",100,0],["Per-core + work stealing","50",1.2,1]]},
-  big:[["222","GoogleTest cases"],["35–85 ms","per policy on 10k processes"],["1.5×","faster after an optimisation pass"],["1,280→112","starved processes with aging"]]},
+  sum:"See how an operating system decides which program runs next. A deterministic C++20 simulator with 14 scheduling policies, from First Come First Served to EEVDF, the one in today's Linux, plus a browser playground that animates them.",
+  b:["Classic, modern and real-time policies behind one interface, including CFS on a red-black tree, EEVDF, a lottery on a Fenwick tree, and Earliest Deadline First. The engine owns every state change, so all policies run under identical conditions.","1 to 64 cores with shared or per-core queues, affinity, work stealing and load balancing, plus a second mode on real threads.","Deadlock detection, recovery and Banker's avoidance, priority inheritance, and a genetic algorithm that tunes MLFQ: average wait fell 15 to 61% on five workloads it had never seen, at the price of slower first response.","256 C++ tests, clean under address, undefined-behaviour and thread sanitizers. The C++ engine and the playground's JavaScript engine are written separately and checked to produce the same schedules."],
+  c:["C++","JavaScript","Multithreading","CMake","GoogleTest","GitHub Actions"],
+  cmp:{h:"4 cores, 2,000 processes: migrations",r:[["Shared ready queue","5,860",100,0],["Per-core + work stealing","50",1.2,1]]},
+  big:[["14","scheduling policies"],["256","C++ tests"],["34–200 ms","to simulate 10,000 processes"],["1,280→112","starved processes with aging"]]},
  {n:"FastAlloc",v:"sde",g:"https://github.com/Kingdarklord15/memeory-allocator",s:"a malloc replacement in c++20",d:"Dec 2026",t:"Systems · C++20",
-  sum:"A replacement for malloc, the function that gives C and C++ programs their memory. Git, SQLite and Python run on it without any changes to their code.",
+  sum:"A replacement for malloc, the function that gives C and C++ programs their memory. Git, SQLite, Python and Redis run on it without any changes to their code.",
   b:["Each thread keeps its own lists of free memory blocks, so most allocations need no lock. Threads share spare blocks in batches, and unused memory goes back to the operating system.", "Works in real programs: memory freed by a different thread, threads that exit, and programs that fork are all handled.", "Profiled a slow two-thread case, found threads waiting on the same lock, and fixed it: 48 to 412 million operations per second on small objects.", "Debug mode catches double frees, buffer overruns and memory leaks. Unit and randomized stress tests run automatically on every push."],
   c:["C++","Linux","Multithreading","CMake","GitHub Actions"],
   cmp:{h:"Mixed sizes, 2 threads: million ops/s",r:[["mimalloc","71.0",100,0],["FastAlloc","47.2",66.5,1],["jemalloc","42.4",59.7,0],["glibc malloc","26.8",37.7,0]]},
   big:[["2.5×","glibc throughput, mixed sizes, 1 thread"],["30%","less time than glibc on a Python JSON job"],["72","size classes"],["4","allocators compared, losses included"]]},
- {n:"CampusRide",v:"sde",g:"https://github.com/Kingdarklord15/CampusRide2",s:"real-time campus ride-hailing",d:"Dec 2026",t:"Full-stack · Real-time",
-  sum:"A full-stack ride platform for university campuses that connects passengers, shuttle and e-rickshaw drivers, and campus admins, with live dispatch over WebSockets and role-based dashboards.",
-  b:["Socket.IO gateway with an authenticated handshake and a defined event contract: requests reach nearby online drivers, and acceptances and status changes reach passengers live.","Custom JWT auth over cookie or bearer token, role gates for passenger, driver and admin, and silent token refresh.","Prisma + PostgreSQL 16 schema of 11 models for rides, ratings, payments, notifications and audit trails, with Zod validation on every request.","Leaflet maps with hotspot pickers, simulated Cash / UPI / Wallet payments with distance-based fares, and an admin console with KPIs and driver approval. Docker Compose runs all three services."],
+ {n:"CampusRide",v:"sde",g:"https://github.com/Kingdarklord15/CampusRide",s:"real-time campus ride-hailing",d:"Dec 2026",t:"Full-stack · Real-time",
+  sum:"Real-time rides around a university campus. Students book and track a vehicle live on a map, drivers get requests the moment they're made, and the transport office runs the fleet from one screen.",
+  b:["Live over Socket.IO: ride status, driver location, rider and driver chat, and SOS alerts pinned for dispatch. If two drivers accept at the same moment, the database lets only one win.","Riders compare price, seats and arrival time per vehicle, start trips with a 4-digit code, book up to 7 days ahead, and share a trip link that hides phone numbers and the fare. Payments are simulated.","JWT sign-in with role gates for rider, driver and dispatch, fares computed only on the server, and a test that checks responses for leaked passwords.","Home page content appears in 0.5 s on a slow phone, down from about 4 s. Simulated drivers let one person try the whole app."],
   c:["Next.js","TypeScript","Express","PostgreSQL","Socket.IO","JWT auth","Docker"],
-  big:[["3","roles with gated dashboards"],["11","database models"],["8","real-time socket events"],["3","services in Docker Compose"]]},
+  cmp:{h:"Current-ride check, 20,000 rides stored",r:[["Before","71 ms",100,0],["Now","24 ms",33.8,1]]},
+  big:[["3","roles: rider, driver, dispatch"],["14","database models"],["49","API tests on a real database"],["10","browser tests"]]},
+ {n:"Overscope",v:"both",g:"https://github.com/Kingdarklord15/Cross-Chain-Dashboard",s:"app permission auditor",d:"Dec 2026",t:"Security · ML",
+  sum:"Finds the access a company's connected apps don't need. It reads which apps can reach Google Workspace and Microsoft 365, works out what each one really uses, and gives an admin a ranked list to approve.",
+  b:["An exact solver (weighted set cover by branch and bound) finds the lowest-risk permissions that still allow every API call an app made, in about 1 ms for 40 calls. Property tests compare it with brute force.","On 1,809 real Microsoft API calls, its pick matches Microsoft's least-privileged permission 84% of the time, against 40% for a random choice.","Boosted trees predict who will still use an app in the next 90 days. On simulated companies, 1.4% of suggested removals were mistakes, against 8.9% for the usual unused-for-60-days rule, while finding nearly as much unneeded access.","Approvals are refused if the evidence changed since the admin saw it, and the audit log is hash-chained. Tested on sample events and a made-up company, not yet on a live workspace."],
+  c:["Python","FastAPI","React","TypeScript","PostgreSQL","scikit-learn","Docker"],
+  bars:[["Agreement with Microsoft: Overscope",84,1],["Agreement with Microsoft: random pick",40,0],["Wrong removals: Overscope (simulated)",1.4,1],["Wrong removals: 60-day rule (simulated)",8.9,0]],
+  big:[["1 ms","to solve a 40-call app"],["27","backend tests"]]},
+ {n:"Agent Orchestrator",v:"ai",g:"https://github.com/Kingdarklord15/multi-agent-system",s:"learned multi-agent teamwork",d:"Dec 2026",t:"Agents · Reinforcement learning",
+  sum:"Most multi-agent systems run in a hard-coded order. Here a reinforcement learning policy decides which agent acts next and when to stop, trading correct answers against the cost of each call.",
+  b:["PPO written from scratch in PyTorch, choosing between a planner, researcher, coder, critic and generalist that share a blackboard.","Scored on 4,000 questions with cities and wordings never used in training: 94.9% correct, against 93.0% for the best rules I could tune by hand and 70.2% for a fixed pipeline.","The lead grows when agents are less reliable: at twice the error rate, reward is 0.391 against 0.253. On the hardest question type the tuned rules still win.","The agents are simulated, with error rates I chose, because training needs over a million calls. The same five agents can run on a real LLM, and measuring that transfer is the next step."],
+  c:["Python","PyTorch","Reinforcement learning","AI agents","Streamlit"],
+  bars:[["Correct answers: learned policy",94.9,1],["Tuned hand-written rules",93,0],["Fixed pipeline",70.2,0],["Single agent",40.2,0]],
+  big:[["5","seeds, all ahead of the rules"],["1.5M","training steps per policy"]]},
  {n:"CovenantDesk",v:"ai",g:"https://github.com/Kingdarklord15/CovenantDesk",l:"https://kingdarklord15.github.io/CovenantDesk/",s:"bond covenant monitoring for trustees",d:"Dec 2026",t:"Agents · FinTech",
   sum:"Automates a debenture trustee's quarterly job for Indian listed bonds: it reads covenants from offer documents, rebuilds ratios and SEBI security cover from scanned filings, ties them to what the issuer and trustee certified, explains every break, and waits for human sign-off.",
   b:["OCR pipeline for sideways-scanned SEBI cover certificates (OpenCV grid detection, per-cell Tesseract) that accepts a repair only when the certificate's own totals confirm it. Security cover ties to the trustee's figure in 8 of 8 quarters.","Found real issues in public filings: a debt-equity footnote that leaves out preference shares the ratio includes, a net worth restated by exactly its deferred tax assets, and a trustee copy that leaves ₹2,413 crore of debt out of the cover columns.","LLM covenant extraction with quotes verified against the PDF and numbers read by rule: precision 1.00 on an 11-covenant offer document and zero false covenants on a 1,071-page prospectus, against 30 for regex. Runs on local Qwen models through llama.cpp.","Tool-using LLM investigator whose conclusions a verifier must reproduce: never wrong on 24 planted breaks where one-shot prompting was wrong 88% of the time, and tested on a real break against a deterministic playbook.","Isotonic-calibrated breach probabilities, a LangGraph sign-off with a hash-chained audit log, run history in Postgres via SQLAlchemy and Alembic, a FastAPI app with Docker Compose, Excel/PDF packs and 243 tests in CI."],
@@ -421,36 +459,36 @@ const P=[
   big:[["8 / 8","quarters tie to the trustee"],["3","issuers on real filings"]]},
  {n:"TapeRecon",v:"ai",g:"https://github.com/Kingdarklord15/taperecon",s:"loan-tape reconciliation agent",d:"Dec 2026",t:"Agents · FinTech",
   sum:"A LangGraph agent that automates a private-credit operations job: it ties a loan servicer's monthly report to raw SEC EDGAR loan data, explains every mismatch, and pauses for human sign-off with a hash-chained audit log.",
-  b:["Streamed a 240 MB SEC XML tape into a 72-field schema built from the SEC spec, and computed about 40 pool metrics in exact decimal math.","Kept the LLM honest: agents use read-only tools, code re-verifies every proposed explanation, and prospectus rules come back via BM25 + LSA + RRF with verified quotes and page numbers.","Column-mapping agent for messy spreadsheets uses names plus value fingerprints, with confidence calibration deciding what to auto-map.","Exports Excel and PDF sign-off packs; 164 tests running in GitHub Actions CI."],
+  b:["Streamed a 240 MB SEC XML tape into a 72-field schema built from the SEC spec, and computed about 40 pool metrics in exact decimal math.","Kept the LLM honest: agents use read-only tools, code re-verifies every proposed explanation, and prospectus rules come back via BM25 + LSA + RRF with verified quotes and page numbers.","Column-mapping agent for messy spreadsheets uses names plus value fingerprints, with confidence calibration deciding what to auto-map.","Exports Excel and PDF sign-off packs; 184 tests running in GitHub Actions CI, on Linux and Windows."],
   c:["Python","LLM agents","RAG","GitHub Actions"],
   bars:[["Column mapping: names + fingerprints",91.4,1],["Column mapping: names only",46.1,0],["Accuracy on auto-mapped columns",99.3,1],["Columns auto-mapped",54.2,0]],
   big:[["0.934","F1 on planted data errors"],["1.000","tracing loans behind a gap"]]},
  {n:"Lumen",v:"ai",g:"https://github.com/Kingdarklord15/lumen",s:"agentic research workspace",d:"Dec 2026",t:"RAG · Research",
   sum:"A local-first RAG app (FastAPI, React + TypeScript) that harvests papers on any topic from OpenAlex, Crossref, Semantic Scholar, Unpaywall and arXiv, checks they belong, reads open-access full text and answers with page-level citations.",
-  b:["Retrieval pipeline: conversational query rewrite, multi-query + HyDE, BGE dense + BM25 fused with RRF, cross-encoder reranking with per-paper diversity.","Every answer gets a faithfulness score.","Agentic acquire loop: when evidence is weak it finds, downloads and reads new papers, then retries. Answers stream over SSE via Ollama, Anthropic or OpenAI-compatible APIs.","Research tools on the same index: Trend Radar, auto literature review and gap finder, claim checker with quotes, and paper comparison."],
+  b:["Retrieval pipeline: conversational query rewrite, multi-query + HyDE, BGE dense + BM25 fused with RRF, cross-encoder reranking with per-paper diversity.","Every answer gets a faithfulness score, and everything still works without an AI model by quoting the papers directly.","Agentic acquire loop: when evidence is weak it finds, downloads and reads new papers, then retries. Answers stream over SSE via Ollama, Anthropic or OpenAI-compatible APIs.","Research tools on the same index: Trend Radar, auto literature review and gap finder, claim checker with quotes, and paper comparison."],
   c:["Python","FastAPI","React","TypeScript","RAG","LLM APIs"],
-  big:[["5","scholarly APIs harvested"],["52","offline tests"],["4","research tools on one index"],["3","LLM provider options"]]},
- {n:"DoubtVision",v:"ai",g:"https://github.com/Kingdarklord15/doubtvision",s:"verified math & physics tutor",d:"Dec 2026",t:"EdTech · Multi-agent",
-  sum:"A Next.js + TypeScript app for Class 10–12 and JEE students that turns a typed doubt into a 60–120 second narrated, animated lesson through a clarify, plan, script, check, review and repair pipeline.",
-  b:["Streams LLM scene JSON with per-scene Zod validation; the first scene is checked alone so playback starts within seconds.","Symbolic, numeric, unit and graph checkers plus a separate reviewer agent verify the math. Failing scenes are repaired (max 2 tries) or shown as unverified, never hidden.","Streaming tutor chatbot with lesson-aware context, whose equations are re-checked too.","Works across OpenAI, Anthropic and Google, with a no-key demo mode."],
+  big:[["5","scholarly APIs harvested"],["72","offline tests"],["4","research tools on one index"],["3","LLM provider options"]]},
+ {n:"DoubtVision",v:"ai",g:"https://github.com/Kingdarklord15/doubtvision",s:"verified maths & science tutor",d:"Dec 2026",t:"EdTech · Multi-agent",
+  sum:"A Next.js + TypeScript app for school, JEE / NEET and college students that turns a maths, physics, chemistry or science doubt into a 60–120 second narrated, animated lesson through a clarify, plan, script, check, review and repair pipeline.",
+  b:["Streams LLM scene JSON with per-scene Zod validation; the title plays while its checks run, and the rest follow in reviewed batches.","Symbolic, numeric, unit, graph and chemical-reaction checkers plus a separate reviewer agent verify each step. Failing scenes are repaired (max 2 tries) or shown as unverified, never hidden.","Streaming tutor chatbot with lesson-aware context, whose equations are re-checked too.","Works across OpenAI, Anthropic and Google, with a no-key demo mode."],
   c:["Next.js","TypeScript","LLM APIs"],
-  big:[["60–120 s","narrated lesson per doubt"],["9","animated scene templates"],["2","max repair attempts"],["37","tests"]]},
+  big:[["60–120 s","narrated lesson per doubt"],["9","animated scene templates"],["2","max repair attempts"],["67","tests"]]},
  {n:"The Living Book",v:"ai",g:"https://github.com/Kingdarklord15/living_book_stem",s:"ai reading & research platform",d:"Nov 2026",t:"RAG · EdTech",
   sum:"An AI reading, research and spaced-repetition platform built around a 764-page Springer textbook on scanning transmission electron microscopy, with every answer tied to pages it can prove.",
   b:["Ingests all 764 pages, keeping both PDF and printed page numbers, the 341-item table of contents across 18 chapters, and 418 figures.","Hybrid retrieval: MiniLM embeddings in ChromaDB plus BM25 that preserves STEM notation like SrTiO3 and HAADF, fused with RRF and reranked by a cross-encoder.","A citation verifier checks every cited page and quote against the extracted page text, marks anything unverified, and abstains when evidence is weak.","Eight workspaces: reader, knowledge graph, grounded Ask AI, SM-2 flashcards and quizzes, cross-chapter research, visual studio and a personal library."],
   c:["Python","FastAPI","React","TypeScript","RAG","SQLite"],
   big:[["764","pages ingested"],["418","figures preserved"],["55","gold-labelled eval questions"],["8","integrated workspaces"]]},
- {n:"WayfareWise",v:"both",g:"https://github.com/Kingdarklord15/wayfarewise-final",s:"ai trip planner for india",d:"Dec 2026",t:"Full-stack · RAG",
+ {n:"WayfareWise",v:"both",g:"https://github.com/Kingdarklord15/wayfarewise-final",s:"ai trip planner for india",w:"Team of two",d:"Dec 2026",t:"Full-stack · RAG",
   sum:"Plans trips across India around your budget, season, mood and company: it ranks destinations with an explainable scoring model, builds a day-by-day itinerary on an interactive map, and answers travel questions with cited RAG.",
-  b:["Recommender weighs 7 signals with a per-factor breakdown in the UI; costs come from the real distance to the destination, hotel style and trip length.","RAG over a curated guide corpus: heading-aware chunks, BM25 + dense retrieval fused with RRF, and answers that cite the guide section they came from, streamed over SSE.","Leaflet maps with colour-coded day routes, layer toggles and three map styles; live 5-day weather from Open-Meteo; JWT accounts with saved trips and shareable links.","Works offline: extractive cited answers without an API key, local embeddings, estimated weather and an in-memory database. Docker, CI and 23 backend tests."],
+  b:["Recommender weighs 7 signals with a per-factor breakdown in the UI and re-ranks in about 2 ms as you change anything; costs come from the real distance to the destination, hotel style and trip length.","RAG over a curated guide corpus: heading-aware chunks, BM25 + dense retrieval fused with RRF, and answers that cite the guide section they came from, streamed over SSE.","Leaflet maps with colour-coded day routes, layer toggles and three map styles. The plan shows at once, then live 5-day weather from Open-Meteo fills in. JWT accounts with saved trips and shareable links.","Works offline: extractive cited answers without an API key, local embeddings, estimated weather and an in-memory database. Docker, CI and 46 backend tests."],
   c:["Python","React","MongoDB","JWT auth","RAG","Docker","GitHub Actions"],
-  big:[["7","scoring signals, explained"],["23","backend tests"],["3","map styles, no API key"],["0","keys needed to run offline"]]},
- {n:"Netflix Recommender",v:"ai",g:"https://github.com/Kingdarklord15/Netflix-Recommendation-System",s:"hybrid collaborative filtering",d:"Jun 2026",t:"Classic ML",
-  sum:"Benchmarked user-based CF, item-based CF and SVD matrix factorization on 1M Netflix Prize ratings across 289K users and 16K movies, ranked with MAP@10, with top-10 picks in a Streamlit UI.",
-  b:["Proposed a Dynamic Hybrid SVD that shifts weight between SVD and popularity based on user activity, to handle cold-start users.","Handled a very sparse user-movie matrix."],
-  c:["Python","Pandas","scikit-learn","Streamlit"],
-  rmse:[["SVD",.961],["Next best CF",1.02],["Other CF",1.08]],
-  big:[["1M","ratings"],["289K","users"]]},
+  big:[["7","scoring signals, explained"],["46","backend tests"],["3","map styles, no API key"],["0","keys needed to run offline"]]},
+ {n:"Netflix Recommender",v:"ai",g:"https://github.com/Kingdarklord15/Netflix-Recommendation-System",s:"dynamic hybrid recommender",w:"Team of two",d:"Dec 2026",t:"Classic ML",
+  sum:"Rate a few films and get recommendations with the reasons behind each one. Trained on 9.5M Netflix Prize ratings and served by a FastAPI app with a taste map that places films by who likes them.",
+  b:["Rebuilt so every score comes from one command. Version 1 sampled random rows, leaving a typical person with 2 ratings; version 2 samples whole people, who typically have 98.","A dynamic mix of EASE, SVD and popularity that shifts with how many films you have rated. MAP@10 is 0.130, about twice version 1 on the same test of 2,500 unseen people.","Main lesson: predicting stars well is not recommending well. Item-based CF nearly matches SVD on star error (0.853 against 0.851) yet recommends worse than plain popularity."],
+  c:["Python","Pandas","NumPy","SciPy","FastAPI","JavaScript"],
+  cmp:{h:"MAP@10, higher is better",r:[["Dynamic hybrid (v2)","0.130",100,1],["EASE","0.125",96.2,0],["Version 1","0.066",50.8,0],["SVD","0.057",43.8,0],["Popularity","0.044",33.8,0]]},
+  big:[["70%","of people got at least one hit"],["9.5M","ratings in the sample"],["5,346","titles"],["33","tests"]]},
  {n:"EV Dynamic Pricing",v:"ai",g:"https://github.com/Kingdarklord15/EV_Dynamic_Pricing",s:"demand forecasting & tariff agents",d:"Jun 2026",t:"ML · Energy",
   sum:"A three-agent pipeline for EV charging stations: one forecasts charging demand, one sets utilization-aware tariffs, and one monitors whether the new prices actually earn more and decides to keep or revise the policy.",
   b:["Built the dataset from UrbanEV (248 stations, 8,639 time intervals of demand, occupancy and price), plus 4,803 charging sessions pulled from the Caltech ACN-Data API.","Demand agent: a Random Forest on occupancy, price and time features with a chronological 80/20 split to avoid look-ahead leakage; still reaches R² 0.923 with lagged price removed.","Tariff agent: occupancy percentiles define high, medium and low utilization, raising prices up to 15% at peak and cutting 15% off-peak.","Monitoring agent: compares revenue before and after per interval and feeds back whether to retain or revise the policy."],
@@ -458,8 +496,8 @@ const P=[
   big:[["0.938","R² on demand forecast"],["2.17","MAE on held-out data"],["+4.21%","projected revenue, demand held fixed"],["248","stations modelled"]]},
 ];
 const gh="https://github.com/Kingdarklord15";
-const ART={"CovenantDesk": "<rect x=\"60\" y=\"30\" width=\"170\" height=\"230\" rx=\"4\"/><path d=\"M85 70H205M85 95H205M85 120H180M85 145H205M85 170H160\"/><path d=\"M85 205H205\" stroke-width=\"3\"/><path d=\"M250 230V120M300 230V80M350 230V150\" stroke-width=\"16\"/><path d=\"M240 105H370\" stroke-dasharray=\"6 6\"/><circle cx=\"320\" cy=\"60\" r=\"22\"/><path d=\"M309 60l8 8 15-17\" stroke-width=\"3\"/>", "Process Scheduler": "<rect x=\"20\" y=\"60\" width=\"360\" height=\"50\"/><rect x=\"20\" y=\"130\" width=\"360\" height=\"50\"/><path d=\"M110 60V110M170 60V110M260 60V110M90 130V180M150 130V180M240 130V180M320 130V180\"/><path d=\"M20 210H380M20 205V215M110 205V215M200 205V215M290 205V215M380 205V215\"/><circle cx=\"340\" cy=\"250\" r=\"30\"/><path d=\"M340 230V250L355 260\"/>", "FastAlloc": "<rect x=\"20\" y=\"30\" width=\"360\" height=\"44\"/><path d=\"M65 30V74M110 30V74M155 30V74M200 30V74M245 30V74M290 30V74M335 30V74\"/><rect x=\"20\" y=\"128\" width=\"360\" height=\"44\"/><path d=\"M110 128V172M200 128V172M290 128V172\"/><rect x=\"20\" y=\"226\" width=\"360\" height=\"44\"/><path d=\"M200 226V270\"/><rect x=\"110\" y=\"30\" width=\"45\" height=\"44\" stroke-width=\"4\"/><rect x=\"110\" y=\"128\" width=\"90\" height=\"44\" stroke-width=\"4\"/><path d=\"M132 74V128M155 172V226M290 226V172M312 128V74\" stroke-dasharray=\"4 6\"/><path d=\"M126 118l6 10 6-10M149 216l6 10 6-10M284 182l6-10 6 10M306 84l6-10 6 10\"/>", "CampusRide": "<path d=\"M0 80H400M0 170H400M0 250H400M90 0V300M220 0V300M330 0V300\" stroke-opacity=\".5\"/><path d=\"M50 250 H90 V170 H220 V80 H340\" stroke-width=\"4\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/><path d=\"M340 80c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -6)\"/><rect x=\"30\" y=\"230\" width=\"40\" height=\"26\" rx=\"6\"/><circle cx=\"40\" cy=\"260\" r=\"5\"/><circle cx=\"60\" cy=\"260\" r=\"5\"/>","TapeRecon": "<rect x=\"20\" y=\"30\" width=\"360\" height=\"240\" rx=\"4\"/><path d=\"M20 70H380M20 110H380M20 150H380M20 190H380M20 230H380M110 30V270M200 30V270M290 30V270\"/><rect x=\"200\" y=\"150\" width=\"90\" height=\"40\" stroke-width=\"4\"/><path d=\"M300 170 C 340 170, 350 120, 395 110\"/><circle cx=\"395\" cy=\"110\" r=\"6\"/>", "Lumen": "<rect x=\"40\" y=\"40\" width=\"160\" height=\"210\" rx=\"4\" transform=\"rotate(-8 120 145)\"/><rect x=\"110\" y=\"30\" width=\"160\" height=\"210\" rx=\"4\"/><path d=\"M130 70H250M130 95H250M130 120H220M130 145H250M130 170H200\"/><rect x=\"128\" y=\"113\" width=\"100\" height=\"14\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"150\" r=\"44\"/><path d=\"M352 182L392 222\" stroke-width=\"6\"/>", "DoubtVision": "<path d=\"M30 260H380M30 260V30\"/><path d=\"M30 260 Q 205 -60 380 260\" stroke-width=\"3\"/><path d=\"M205 50V260\" stroke-dasharray=\"6 6\"/><circle cx=\"118\" cy=\"120\" r=\"9\"/><text x=\"250\" y=\"80\" font-size=\"30\" font-family=\"Playfair Display, serif\" fill=\"#fff\" stroke=\"none\">h = ut − ½gt²</text>", "The Living Book": "<path d=\"M200 70 C 150 40, 80 40, 30 60 V 260 C 80 240, 150 240, 200 270 C 250 240, 320 240, 370 260 V 60 C 320 40, 250 40, 200 70 Z\"/><path d=\"M200 70V270\"/><path d=\"M60 100 C 100 90, 150 92, 180 105M60 130 C 100 120, 150 122, 180 135M60 160 C 100 150, 150 152, 180 165M220 105 C 250 92, 300 90, 340 100M220 135 C 250 122, 300 120, 340 130\"/><circle cx=\"290\" cy=\"190\" r=\"28\"/><path d=\"M262 190H318M290 162V218\"/>", "WayfareWise": "<path d=\"M40 240 C 90 200, 80 140, 150 130 S 230 170, 270 110 S 330 60, 370 50\" stroke-dasharray=\"2 10\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M40 240c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -30)\"/><path d=\"M150 130c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -30)\"/><path d=\"M370 50c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 30)\"/><circle cx=\"300\" cy=\"230\" r=\"40\"/><path d=\"M300 190V270M260 230H340M300 196L308 230L300 264L292 230Z\"/>", "Netflix Recommender": "<rect x=\"20\" y=\"70\" width=\"360\" height=\"160\"/><path d=\"M20 90H380M20 210H380\"/><path d=\"M30 76h10v8H30zM60 76h10v8H60zM90 76h10v8H90zM120 76h10v8h-10zM150 76h10v8h-10zM180 76h10v8h-10zM210 76h10v8h-10zM240 76h10v8h-10zM270 76h10v8h-10zM300 76h10v8h-10zM330 76h10v8h-10zM360 76h10v8h-10zM30 216h10v8H30zM60 216h10v8H60zM90 216h10v8H90zM120 216h10v8h-10zM150 216h10v8h-10zM180 216h10v8h-10zM210 216h10v8h-10zM240 216h10v8h-10zM270 216h10v8h-10zM300 216h10v8h-10zM330 216h10v8h-10zM360 216h10v8h-10z\"/><rect x=\"40\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"125\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"210\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"295\" y=\"105\" width=\"70\" height=\"90\"/><path d=\"M75 135l8 16h17l-14 10 5 17-16-10-16 10 5-17-14-10h17z\"/>", "EV Dynamic Pricing": "<rect x=\"60\" y=\"40\" width=\"130\" height=\"220\" rx=\"14\"/><rect x=\"82\" y=\"64\" width=\"86\" height=\"60\" rx=\"4\"/><path d=\"M135 150 L112 195 H135 L122 235 L160 180 H137 L150 150 Z\" stroke-width=\"3\"/><path d=\"M190 200 C 250 200, 240 120, 300 120 H 330\"/><rect x=\"330\" y=\"105\" width=\"40\" height=\"30\" rx=\"5\"/><path d=\"M370 112H390M370 128H390\"/><path d=\"M230 260 L270 230 L300 245 L340 200 L380 210\" stroke-width=\"3\"/>"};
-const ORD={sde:["Process Scheduler","FastAlloc","CampusRide","WayfareWise"]};
+const ART={"Agent Orchestrator": "<circle cx=\"200\" cy=\"150\" r=\"34\"/><path d=\"M174 128L92 66M226 128L308 66M174 172L92 234M226 172L308 234M200 184V262\"/><rect x=\"36\" y=\"36\" width=\"72\" height=\"40\" rx=\"4\"/><rect x=\"292\" y=\"36\" width=\"72\" height=\"40\" rx=\"4\"/><rect x=\"36\" y=\"224\" width=\"72\" height=\"40\" rx=\"4\"/><rect x=\"292\" y=\"224\" width=\"72\" height=\"40\" rx=\"4\" stroke-width=\"4\"/><path d=\"M186 150l10 11 20-23\" stroke-width=\"3\"/>","Overscope": "<circle cx=\"110\" cy=\"150\" r=\"56\"/><circle cx=\"110\" cy=\"150\" r=\"20\"/><path d=\"M166 150H370M300 150V190M335 150V178M265 150V205\" stroke-width=\"4\"/><path d=\"M230 60H370M230 90H370M230 120H320\" stroke-dasharray=\"6 6\"/><path d=\"M222 96L378 54\" stroke-width=\"3\"/>", "CovenantDesk": "<rect x=\"60\" y=\"30\" width=\"170\" height=\"230\" rx=\"4\"/><path d=\"M85 70H205M85 95H205M85 120H180M85 145H205M85 170H160\"/><path d=\"M85 205H205\" stroke-width=\"3\"/><path d=\"M250 230V120M300 230V80M350 230V150\" stroke-width=\"16\"/><path d=\"M240 105H370\" stroke-dasharray=\"6 6\"/><circle cx=\"320\" cy=\"60\" r=\"22\"/><path d=\"M309 60l8 8 15-17\" stroke-width=\"3\"/>", "Process Scheduler": "<rect x=\"20\" y=\"60\" width=\"360\" height=\"50\"/><rect x=\"20\" y=\"130\" width=\"360\" height=\"50\"/><path d=\"M110 60V110M170 60V110M260 60V110M90 130V180M150 130V180M240 130V180M320 130V180\"/><path d=\"M20 210H380M20 205V215M110 205V215M200 205V215M290 205V215M380 205V215\"/><circle cx=\"340\" cy=\"250\" r=\"30\"/><path d=\"M340 230V250L355 260\"/>", "FastAlloc": "<rect x=\"20\" y=\"30\" width=\"360\" height=\"44\"/><path d=\"M65 30V74M110 30V74M155 30V74M200 30V74M245 30V74M290 30V74M335 30V74\"/><rect x=\"20\" y=\"128\" width=\"360\" height=\"44\"/><path d=\"M110 128V172M200 128V172M290 128V172\"/><rect x=\"20\" y=\"226\" width=\"360\" height=\"44\"/><path d=\"M200 226V270\"/><rect x=\"110\" y=\"30\" width=\"45\" height=\"44\" stroke-width=\"4\"/><rect x=\"110\" y=\"128\" width=\"90\" height=\"44\" stroke-width=\"4\"/><path d=\"M132 74V128M155 172V226M290 226V172M312 128V74\" stroke-dasharray=\"4 6\"/><path d=\"M126 118l6 10 6-10M149 216l6 10 6-10M284 182l6-10 6 10M306 84l6-10 6 10\"/>", "CampusRide": "<path d=\"M0 80H400M0 170H400M0 250H400M90 0V300M220 0V300M330 0V300\" stroke-opacity=\".5\"/><path d=\"M50 250 H90 V170 H220 V80 H340\" stroke-width=\"4\" stroke-dasharray=\"4 10\" stroke-linecap=\"round\"/><path d=\"M340 80c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -6)\"/><rect x=\"30\" y=\"230\" width=\"40\" height=\"26\" rx=\"6\"/><circle cx=\"40\" cy=\"260\" r=\"5\"/><circle cx=\"60\" cy=\"260\" r=\"5\"/>","TapeRecon": "<rect x=\"20\" y=\"30\" width=\"360\" height=\"240\" rx=\"4\"/><path d=\"M20 70H380M20 110H380M20 150H380M20 190H380M20 230H380M110 30V270M200 30V270M290 30V270\"/><rect x=\"200\" y=\"150\" width=\"90\" height=\"40\" stroke-width=\"4\"/><path d=\"M300 170 C 340 170, 350 120, 395 110\"/><circle cx=\"395\" cy=\"110\" r=\"6\"/>", "Lumen": "<rect x=\"40\" y=\"40\" width=\"160\" height=\"210\" rx=\"4\" transform=\"rotate(-8 120 145)\"/><rect x=\"110\" y=\"30\" width=\"160\" height=\"210\" rx=\"4\"/><path d=\"M130 70H250M130 95H250M130 120H220M130 145H250M130 170H200\"/><rect x=\"128\" y=\"113\" width=\"100\" height=\"14\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"150\" r=\"44\"/><path d=\"M352 182L392 222\" stroke-width=\"6\"/>", "DoubtVision": "<path d=\"M30 260H380M30 260V30\"/><path d=\"M30 260 Q 205 -60 380 260\" stroke-width=\"3\"/><path d=\"M205 50V260\" stroke-dasharray=\"6 6\"/><circle cx=\"118\" cy=\"120\" r=\"9\"/><text x=\"250\" y=\"80\" font-size=\"30\" font-family=\"Playfair Display, serif\" fill=\"#fff\" stroke=\"none\">h = ut − ½gt²</text>", "The Living Book": "<path d=\"M200 70 C 150 40, 80 40, 30 60 V 260 C 80 240, 150 240, 200 270 C 250 240, 320 240, 370 260 V 60 C 320 40, 250 40, 200 70 Z\"/><path d=\"M200 70V270\"/><path d=\"M60 100 C 100 90, 150 92, 180 105M60 130 C 100 120, 150 122, 180 135M60 160 C 100 150, 150 152, 180 165M220 105 C 250 92, 300 90, 340 100M220 135 C 250 122, 300 120, 340 130\"/><circle cx=\"290\" cy=\"190\" r=\"28\"/><path d=\"M262 190H318M290 162V218\"/>", "WayfareWise": "<path d=\"M40 240 C 90 200, 80 140, 150 130 S 230 170, 270 110 S 330 60, 370 50\" stroke-dasharray=\"2 10\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M40 240c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -30)\"/><path d=\"M150 130c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 -30)\"/><path d=\"M370 50c0-14 22-30 22-44a22 22 0 0 0-44 0c0 14 22 30 22 44z\" transform=\"translate(0 30)\"/><circle cx=\"300\" cy=\"230\" r=\"40\"/><path d=\"M300 190V270M260 230H340M300 196L308 230L300 264L292 230Z\"/>", "Netflix Recommender": "<rect x=\"20\" y=\"70\" width=\"360\" height=\"160\"/><path d=\"M20 90H380M20 210H380\"/><path d=\"M30 76h10v8H30zM60 76h10v8H60zM90 76h10v8H90zM120 76h10v8h-10zM150 76h10v8h-10zM180 76h10v8h-10zM210 76h10v8h-10zM240 76h10v8h-10zM270 76h10v8h-10zM300 76h10v8h-10zM330 76h10v8h-10zM360 76h10v8h-10zM30 216h10v8H30zM60 216h10v8H60zM90 216h10v8H90zM120 216h10v8h-10zM150 216h10v8h-10zM180 216h10v8h-10zM210 216h10v8h-10zM240 216h10v8h-10zM270 216h10v8h-10zM300 216h10v8h-10zM330 216h10v8h-10zM360 216h10v8h-10z\"/><rect x=\"40\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"125\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"210\" y=\"105\" width=\"70\" height=\"90\"/><rect x=\"295\" y=\"105\" width=\"70\" height=\"90\"/><path d=\"M75 135l8 16h17l-14 10 5 17-16-10-16 10 5-17-14-10h17z\"/>", "EV Dynamic Pricing": "<rect x=\"60\" y=\"40\" width=\"130\" height=\"220\" rx=\"14\"/><rect x=\"82\" y=\"64\" width=\"86\" height=\"60\" rx=\"4\"/><path d=\"M135 150 L112 195 H135 L122 235 L160 180 H137 L150 150 Z\" stroke-width=\"3\"/><path d=\"M190 200 C 250 200, 240 120, 300 120 H 330\"/><rect x=\"330\" y=\"105\" width=\"40\" height=\"30\" rx=\"5\"/><path d=\"M370 112H390M370 128H390\"/><path d=\"M230 260 L270 230 L300 245 L340 200 L380 210\" stroke-width=\"3\"/>"};
+const ORD={sde:["Process Scheduler","FastAlloc","CampusRide","Overscope","WayfareWise"],ai:["CovenantDesk","TapeRecon","Agent Orchestrator","Overscope","Lumen","DoubtVision","The Living Book","WayfareWise","Netflix Recommender","EV Dynamic Pricing"]};
 const renderP=v=>{const L=P.filter(p=>p.v===v||p.v==='both');if(ORD[v])L.sort((a,b)=>ORD[v].indexOf(a.n)-ORD[v].indexOf(b.n));document.getElementById('projects').innerHTML=L.map(p=>{
  let side='';
  if(p.bars) side+='<h4>Measured results</h4>'+p.bars.map(b=>`<div class="bar"><div class="l"><span>${b[0]}</span><b>${b[1]}%</b></div><div class="t"><div class="f${b[2]?' r':''}" data-w="${b[1]}"></div></div></div>`).join('')+'<div class="big" style="margin-top:20px">';
@@ -467,9 +505,9 @@ const renderP=v=>{const L=P.filter(p=>p.v===v||p.v==='both');if(ORD[v])L.sort((a
  else if(p.cmp) side+=`<h4>${p.cmp.h}</h4>`+p.cmp.r.map(b=>`<div class="bar"><div class="l"><span>${b[0]}</span><b>${b[1]}</b></div><div class="t"><div class="f${b[3]?' r':''}" data-w="${b[2]}"></div></div></div>`).join('')+'<div class="big" style="margin-top:20px">';
  else side+='<h4>By the numbers</h4><div class="big">';
  side+=p.big.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')+'</div>';
- return `<article class="proj rv">${ART[p.n]?`<svg class="art" viewBox="0 0 400 300" aria-hidden="true">${ART[p.n]}</svg>`:''}<div><div class="meta"><span class="tag">${p.t}</span><span>${p.d}</span><span>Personal project</span></div><h3>${p.n}<small>${p.s}</small></h3><p class="sum">${p.sum}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.c.map(x=>`<span>${x}</span>`).join('')}</div><a class="gh" href="${p.g}">View ${p.n} on GitHub →</a>${p.l?`<a class="gh" style="margin-left:22px" href="${p.l}">Live demo →</a>`:''}</div><aside class="side"><div class="in2">${side}</div></aside></article>`}).join('');};
+ return `<article class="proj rv">${ART[p.n]?`<svg class="art" viewBox="0 0 400 300" aria-hidden="true">${ART[p.n]}</svg>`:''}<div><div class="meta"><span class="tag">${p.t}</span><span>${p.d}</span><span>${p.w||'Personal project'}</span></div><h3>${p.n}<small>${p.s}</small></h3><p class="sum">${p.sum}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.c.map(x=>`<span>${x}</span>`).join('')}</div><a class="gh" href="${p.g}">View ${p.n} on GitHub →</a>${p.l?`<a class="gh" style="margin-left:22px" href="${p.l}">Live demo →</a>`:''}</div><aside class="side"><div class="in2">${side}</div></aside></article>`}).join('');};
 
-const SK={"ai":[["Languages",["Python","C++","TypeScript","SQL"]],["AI & LLMs",["LLM APIs","RAG","Prompting","AI agents","Embeddings"]],["Machine learning",["scikit-learn","Pandas","OpenCV","Jupyter","Streamlit"]],["Web & tools",["FastAPI","React","PostgreSQL","MongoDB","Git","Docker"]]],"sde":[["Languages",["C++","Python","TypeScript","SQL"]],["CS fundamentals",["Data structures & algorithms","Object-oriented programming","Operating systems","Multithreading"]],["Web & databases",["React","Next.js","Node.js & Express","REST APIs","PostgreSQL","MongoDB"]],["Tools & testing",["Git & GitHub","Linux","Docker","CMake","GoogleTest","GitHub Actions"]]]};
+const SK={"ai":[["Languages",["Python","C++","TypeScript","SQL"]],["AI & LLMs",["LLM APIs","RAG","Prompting","AI agents","Embeddings"]],["Machine learning",["PyTorch","scikit-learn","Pandas","OpenCV","Streamlit"]],["Web & tools",["FastAPI","React","PostgreSQL","MongoDB","Git","Docker"]]],"sde":[["Languages",["C++","Python","TypeScript","SQL"]],["CS fundamentals",["Data structures & algorithms","Object-oriented programming","Operating systems","Multithreading"]],["Web & databases",["React","Next.js","Node.js & Express","REST APIs","PostgreSQL","MongoDB"]],["Tools & testing",["Git & GitHub","Linux","Docker","CMake","GoogleTest","GitHub Actions"]]]};
 const renderS=v=>{document.getElementById('sk').innerHTML=SK[v].map(s=>`<div><h3>${s[0]}</h3><ul>${s[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');};
 
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -500,7 +538,6 @@ const mk=(t,a,p=vs)=>{const e=document.createElementNS(NS,t);for(const k in a)e.
 const X0=34,X1=286,Y0=146,PK=26,TX=(X0+X1)/2;
 const fx=k=>X0+k*(X1-X0),fy=k=>Y0-(Y0-PK)*4*k*(1-k);
 mk('line',{x1:X0,y1:Y0,x2:X1+6,y2:Y0,stroke:'#555'});mk('line',{x1:X0,y1:Y0,x2:X0,y2:14,stroke:'#555'});
-mk('text',{x:X1+6,y:Y0-6,'font-size':10,fill:'#a8a8a8','text-anchor':'end','font-family':'Inter'}).textContent='time';
 mk('text',{x:X0-6,y:20,'font-size':10,fill:'#a8a8a8','text-anchor':'end','font-family':'Inter'}).textContent='h';
 let d='';for(let i=0;i<=60;i++){const k=i/60;d+=(i?'L':'M')+fx(k).toFixed(1)+' '+fy(k).toFixed(1)}
 const curve=mk('path',{d,fill:'none',stroke:'#fff','stroke-width':1.8});const CL=curve.getTotalLength();
@@ -510,73 +547,82 @@ mk('path',{d:`M${X0} ${Y0+10} H${TX-2}`,stroke:'#bdbdba'},bu);mk('text',{x:(X0+T
 mk('path',{d:`M${TX+2} ${Y0+10} H${X1}`,stroke:'#bdbdba'},bd);mk('text',{x:(TX+X1)/2,y:Y0+21,'font-size':11,fill:'#fff','text-anchor':'middle','font-family':'Playfair Display, serif'},bd).textContent='t down = u/g';
 const ball=mk('circle',{r:5,fill:'#fff',cx:X0,cy:Y0,opacity:0});
 const vball=mk('circle',{r:3.5,fill:'none',stroke:'#fff',cx:X0,cy:Y0,opacity:0});
-const vq=$('vq'),veq=[...$('veq').children],vchk=[...$('vchk').children],vcap=$('vcap'),vpro=$('vpro'),vtime=$('vtime');
-const VQ="Why does a ball take the same time to go up and come down?";
-const caps=["Let's plot the ball's height against time.","Height follows h(t) = ut − ½gt², a parabola.","It rises until its speed hits zero, at t = u/g.","Falling from that peak takes exactly u/g again, so the times match.","Every step was checked before you saw it."];
-const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-let vT=0,vRun=false;
-let vS=0;const vtick=()=>{if(!vRun)return;vT=Math.min(1,(performance.now()-vS)/9400);vpro.style.width=(vT*100)+'%';vtime.textContent=fmt(vT*72)+' / 1:12';requestAnimationFrame(vtick)};
+const vchk=[...$('vchk').children],vcap=$('vcap');
+const caps=["Why does a ball take the same time to go up and come down?","Height follows h = ut − ½gt², a parabola.","It rises until its speed hits zero, at t = u/g.","Falling from the peak takes u/g again."];
 const ballAt=k=>{ball.setAttribute('cx',fx(k));ball.setAttribute('cy',fy(k));vball.setAttribute('cy',fy(k))};
 const moveBall=(a,b,ms)=>new Promise(res=>{const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);ballAt(a+(b-a)*k);if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
 const drawCurve=ms=>new Promise(res=>{curve.style.transition='none';curve.style.strokeDasharray=CL;curve.style.strokeDashoffset=CL;curve.getBoundingClientRect();curve.style.transition=`stroke-dashoffset ${ms}ms ease`;curve.style.strokeDashoffset=0;setTimeout(res,ms)});
-async function doubt(){await type(vq,VQ,32);vRun=true;vT=0;vS=performance.now();requestAnimationFrame(vtick);
- vcap.textContent=caps[0];await drawCurve(1600);
- vcap.textContent=caps[1];veq[0].classList.add('on');await wait(500);vchk[0].classList.add('on');await wait(900);
- vcap.textContent=caps[2];ball.setAttribute('opacity',1);vball.setAttribute('opacity',1);await moveBall(0,.5,1500);apex.setAttribute('opacity',1);bu.setAttribute('opacity',1);await wait(400);
- vcap.textContent=caps[3];await moveBall(.5,1,1500);bd.setAttribute('opacity',1);veq[1].classList.add('on');await wait(500);vchk[1].classList.add('on');await wait(350);vchk[2].classList.add('on');await wait(500);
- vcap.textContent=caps[4];vchk[3].classList.add('on');await wait(1600);vRun=false;vpro.style.width='100%';vtime.textContent='1:12 / 1:12'}
-const vreset=()=>{vq.textContent='';veq.forEach(e=>e.classList.remove('on'));vchk.forEach(e=>e.classList.remove('on'));vcap.innerHTML='&nbsp;';vpro.style.width='0';vtime.textContent='0:00 / 1:12';
+async function doubt(){await wait(700);vcap.textContent=caps[0];await wait(1900);
+ vcap.textContent=caps[1];await drawCurve(1500);vchk[0].classList.add('on');await wait(700);
+ vcap.textContent=caps[2];ball.setAttribute('opacity',1);vball.setAttribute('opacity',1);await moveBall(0,.5,1600);apex.setAttribute('opacity',1);bu.setAttribute('opacity',1);vchk[1].classList.add('on');await wait(500);
+ vcap.textContent=caps[3];await moveBall(.5,1,1600);bd.setAttribute('opacity',1);vchk[2].classList.add('on')}
+const vreset=()=>{vchk.forEach(e=>e.classList.remove('on'));vcap.innerHTML='&nbsp;';
  curve.style.transition='none';curve.style.strokeDasharray=CL;curve.style.strokeDashoffset=CL;[apex,bu,bd,ball,vball].forEach(e=>e.setAttribute('opacity',0));ballAt(0)};
-const vfinal=()=>{vq.textContent=VQ;veq.forEach(e=>e.classList.add('on'));vchk.forEach(e=>e.classList.add('on'));vcap.textContent=caps[3];vpro.style.width='100%';vtime.textContent='1:12 / 1:12';[apex,bu,bd].forEach(e=>e.setAttribute('opacity',1))};
-// Lumen
-const Q="How does HyDE improve dense retrieval?";
-const A="HyDE has an LLM draft a hypothetical answer, then embeds that draft to find real passages that match it<sup>1</sup>. It helps most with short queries worded unlike the papers<sup>1</sup><sup>2</sup>.";
-const srcs=[...$('dsrc').children];
-async function lumen(){await wait(900);await type($('dq'),Q,40);await wait(700);
- const parts=A.split(/(<sup>\d<\/sup>|\s+)/).filter(Boolean);let h='';for(const p of parts){h+=p;$('dans').innerHTML=h;if(!/^\s+$/.test(p))await wait(60)}
- for(const s of srcs){await wait(300);s.classList.add('on')}await wait(300);$('dfa').style.width='94%';await wait(1200);$('dfv').textContent='0.94'}
-// TapeRecon
-const rowsEl=[...$('drows').children];
-async function tape(){await wait(2500);for(let i=0;i<4;i++){await wait(600);const r=rowsEl[i];r.className=i===3?'bad':'ok';r.lastChild.textContent=i===3?'✗':'✓'}
- await wait(500);$('dnote').textContent='Mismatch found. Tracing loans…';await wait(1400);$('dnote').textContent='Gap traced to 3 loans · explanation re-verified by code ✓';await wait(600);$('dtag').classList.add('on')}
+const vfinal=()=>{vchk.forEach(e=>e.classList.add('on'));vcap.textContent=caps[3];[apex,bu,bd].forEach(e=>e.setAttribute('opacity',1))};
+// Agent team: replay of scripts/run_episode.py --kind compare --seed 1
+const ts=$('tsvg'),HUB=[150,89],AG={planner:[52,24],researcher:[248,24],coder:[248,154],critic:[52,154]},agE={};
+for(const k in AG)agE[k]={e:mk('line',{x1:HUB[0],y1:HUB[1],x2:AG[k][0],y2:AG[k][1],class:'ed'},ts)};
+const node=(x,y,w,h,t,r)=>{const g=mk('g',{class:'ag'},ts);mk('rect',{x:x-w/2,y:y-h/2,width:w,height:h,rx:r},g);mk('text',{x,y:y+4},g).textContent=t;return g};
+const dot=mk('circle',{r:4,fill:'#fff',opacity:0},ts);
+for(const k in AG)agE[k].g=node(AG[k][0],AG[k][1],84,30,k[0].toUpperCase()+k.slice(1),3);
+const hub=node(HUB[0],HUB[1],92,34,'RL policy',17);
+const TQ="Area of Kelwick − area of Marwick?";
+const EP=[['planner','f1 − f2, two facts needed',.05],['researcher','Kelwick = 1209',.03],['researcher','Marwick = 886',.03],['coder','f1 − f2 = 323',.03],['critic','Kelwick rejected',.06,1],['researcher','Kelwick = 827',.03],['coder','f1 − f2 = −59',.03],['critic','Looks right',.06]];
+const addStep=i=>{const x=EP[i],li=document.createElement('li');if(x[3])li.className='bad';li.innerHTML=`<em>${i+1}</em><b>${x[0]}</b><span>${x[1]}</span>`;$('tlog').appendChild(li);while($('tlog').children.length>8)$('tlog').firstChild.remove();
+ $('tn').textContent=i+1;$('tc').textContent=EP.slice(0,i+1).reduce((a,b)=>a+b[2],0).toFixed(2)};
+const send=(a,b,ms)=>new Promise(res=>{dot.setAttribute('opacity',1);const t0=performance.now();const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms));dot.setAttribute('cx',a[0]+(b[0]-a[0])*k);dot.setAttribute('cy',a[1]+(b[1]-a[1])*k);if(k<1)requestAnimationFrame(f);else{dot.setAttribute('opacity',0);res()}};requestAnimationFrame(f)});
+async function team(){await type($('tq'),TQ,34);await wait(300);
+ for(let i=0;i<EP.length;i++){const n=agE[EP[i][0]],p=AG[EP[i][0]];hub.classList.add('on');await wait(180);n.e.classList.add('on');await send(HUB,p,330);hub.classList.remove('on');n.g.classList.add('on');await wait(330);addStep(i);await wait(EP[i][3]?950:330);await send(p,HUB,330);n.g.classList.remove('on');n.e.classList.remove('on')}
+ hub.classList.add('on');await wait(400);$('ttag').classList.add('on')}
+const treset=()=>{$('tq').textContent='';$('tlog').innerHTML='';$('tn').textContent='0';$('tc').textContent='0.00';$('ttag').classList.remove('on');hub.classList.remove('on');dot.setAttribute('opacity',0)};
+const tfinal=()=>{$('tq').textContent=TQ;EP.forEach((x,i)=>addStep(i));hub.classList.add('on');$('ttag').classList.add('on')};
+// Overscope: the Notewell finding from its demo company
+const perm=[...$('operm').children],risk=(w,t)=>{$('orisk').style.width=w+'%';$('oval').textContent=t};
+async function scope(){await wait(1600);risk(100,'37.2');await wait(1500);$('onote').textContent='Checking 178 days of API calls…';await wait(1700);
+ for(const p of perm.slice(0,3)){p.classList.add('cut');await wait(420)}perm[3].classList.add('on');await wait(400);risk(13,'4.8');await wait(1100);$('onote').textContent='Every call it made still works ✓';await wait(700);$('otag').classList.add('on')}
+const oreset=()=>{perm.forEach(p=>p.classList.remove('cut','on'));risk(0,'–');$('onote').innerHTML='&nbsp;';$('otag').classList.remove('on')};
+const ofinal=()=>{perm.forEach((p,i)=>p.classList.add(i<3?'cut':'on'));risk(13,'4.8');$('onote').textContent='Every call it made still works ✓';$('otag').classList.add('on')};
 // Netflix
 const nbars=[...$('nrm').querySelectorAll('i')],npk=[...$('npk').children];
 async function netflix(){await wait(3500);for(const b of nbars){b.style.width=b.dataset.w+'%';await wait(350)}
- await wait(700);$('nnote').textContent='Top-10 picks for an active user';for(const p of npk){await wait(220);p.classList.add('on')}
- await wait(1600);$('nnote').textContent='New user? Hybrid SVD leans on popularity'}
-const reset=()=>{vreset();nbars.forEach(b=>b.style.width='0');npk.forEach(p=>p.classList.remove('on'));$('nnote').innerHTML='&nbsp;';$('dq').textContent='';$('dans').innerHTML='';srcs.forEach(s=>s.classList.remove('on'));$('dfa').style.width='0';$('dfv').textContent='–';
- rowsEl.forEach(r=>{r.className='';r.lastChild.textContent='·'});$('dnote').innerHTML='&nbsp;';$('dtag').classList.remove('on')};
-const finalState=()=>{vfinal();nbars.forEach(b=>b.style.width=b.dataset.w+'%');npk.forEach(p=>p.classList.add('on'));$('nnote').textContent='New user? Hybrid SVD leans on popularity';$('dq').textContent=Q;$('dans').innerHTML=A;srcs.forEach(s=>s.classList.add('on'));$('dfa').style.width='94%';$('dfv').textContent='0.94';
- rowsEl.forEach((r,i)=>{r.className=i===3?'bad':'ok';r.lastChild.textContent=i===3?'✗':'✓'});$('dnote').textContent='Gap traced to 3 loans · explanation re-verified by code ✓';$('dtag').classList.add('on')};
-if(still)finalState();else (async()=>{while(true){reset();await wait(500);await Promise.all([doubt(),lumen(),tape(),netflix()]);await wait(3500)}})();
+ await wait(700);$('nnote').textContent='Top picks, each with the ratings behind it';for(const p of npk){await wait(220);p.classList.add('on')}
+ await wait(1600);$('nnote').textContent='Few ratings yet? The mix leans more on popularity'}
+const reset=()=>{treset();vreset();oreset();nbars.forEach(b=>b.style.width='0');npk.forEach(p=>p.classList.remove('on'));$('nnote').innerHTML='&nbsp;'};
+const finalState=()=>{tfinal();vfinal();ofinal();nbars.forEach(b=>b.style.width=b.dataset.w+'%');npk.forEach(p=>p.classList.add('on'));$('nnote').textContent='Few ratings yet? The mix leans more on popularity'};
+if(still)finalState();else (async()=>{while(true){reset();await wait(500);await Promise.all([team(),doubt(),scope(),netflix()]);await wait(3500)}})();
 // SDE demo loop
-{const s1=$('st1'),s2=$('st2'),s3=$('st3'),g0=$('sg0'),g1=$('sg1'),cb=[...$('scmp').querySelectorAll('i')],clog=$('clog'),car=$('ccar'),route=$('croute'),RL=route.getTotalLength(),wsig=$('wsig'),wsc=$('wsc');
+{const s1=$('st1'),s2=$('st2'),s3=$('st3'),g0=$('sg0'),g1=$('sg1'),cb=[...$('scmp').querySelectorAll('i')],clog=$('clog'),car=$('ccar'),route=$('croute'),RL=route.getTotalLength(),cells=$('fcells'),ft=$('fterm'),fb=[...$('fcmp').querySelectorAll('i')];
 const SH={P1:['#fff','#000'],P2:['#bdbdbd','#000'],P3:['#6f6f6f','#fff'],P4:['#3a3a3a','#fff'],P5:['transparent','#fff']};
-const G=[[['P1',4],['P3',3],['P1',4],['P4',5]],[['P2',4],['P5',2],['P2',3],['P4',3],['',4]]];
-const SIG=[['Interests',.9],['Budget',.78],['Season',.95],['Mood',.7],['Vibe',.84],['Group',.74],['Length',.9]];
-wsig.innerHTML=SIG.map(x=>`<div>${x[0]}<p><i data-h="${x[1]*100}"></i></p></div>`).join('');const wb=[...wsig.querySelectorAll('i')];
-const C1='$ scheduler run --algorithm rr --quantum 4 --cores 2',C2='$ scheduler compare   # avg wait, lower is better',C3='$ ctest --test-dir build';
-const R1='avg wait 5.2 · turnaround 11.8 · utilization 94%',R3='<b>100% tests passed, 0 failed out of 222</b> · ASan ✓ TSan ✓ Valgrind ✓';
-const blk=(p,n)=>{const c=SH[p]||['transparent','#555'];return `<i style="flex:${n};background:${c[0]};color:${c[1]};${p==='P5'?'outline:1px solid #fff;outline-offset:-3px;':''}">${p||'idle'}</i>`};
-const LOG=[['→','ride:request','Main Gate → Library'],['←','ride:request-created','3 drivers notified'],['→','ride:accept','driver #12'],['←','ride:accepted','passenger notified'],['→','ride:status-update','IN_PROGRESS'],['←','ride:status-changed','COMPLETED · fare settled']];
+// real output: P1–P5 arrive at 0,0,1,3,5 with bursts 8,4,9,5,2; rr:4 on two cores
+const G=[[['P1',4],['P3',4],['P1',4],['P4',1],['',2]],[['P2',4],['P4',4],['P5',2],['P3',5]]];
+const GO=[[0,0],[1,0],[0,1],[1,1],[0,2],[1,2],[1,3],[0,3],[0,4]];
+cells.innerHTML='<i></i>'.repeat(8);const fc=[...cells.children];
+const C1='$ scheduler algorithm --spec rr:4\n$ scheduler run',C2='$ scheduler compare   # average wait',C3='$ make test';
+const R1='avg wait 3.4 · max wait 5 · CPU 93.3%',R3='<b>256 tests passed</b> · C++ and JS engines agree ✓';
+const blk=(p,n)=>{const c=SH[p]||['transparent','#555'];return `<i style="flex:${n};background:${c[0]};color:${c[1]};${p==='P5'?'outline:1px solid #fff;outline-offset:-3px;':''}">${n>1?p:''}</i>`};
+const LOG=[['→','ride:requested','to 3'],['←','ride:accepted','Ramesh'],['←','ride:arriving','2 min'],['→','start code','matches ✓'],['←','ride:started','link shared'],['←','ride:driver-location',''],['←','ride:completed','UPI ✓']];
 const addLog=l=>{const li=document.createElement('li');li.innerHTML=`<em>${l[0]}</em> <b>${l[1]}</b> <em>${l[2]}</em>`;clog.appendChild(li);while(clog.children.length>6)clog.firstChild.remove()};
 const carAt=k=>{const p=route.getPointAtLength(k*RL);car.setAttribute('cx',p.x);car.setAttribute('cy',p.y)};
 const drive=ms=>new Promise(res=>{const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);carAt(k);if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
-async function sched(){await type(s1,C1,30);for(let i=0;i<5;i++){await wait(320);if(G[0][i])g0.insertAdjacentHTML('beforeend',blk(...G[0][i]));if(G[1][i])g1.insertAdjacentHTML('beforeend',blk(...G[1][i]))}
- await wait(400);s1.textContent=C1+'\n'+R1;await wait(700);await type(s2,C2,26);for(const b of cb){await wait(250);b.style.width=b.dataset.w+'%'}
+async function sched(){await type(s1,C1,26);for(const [c,i] of GO){await wait(300);(c?g1:g0).insertAdjacentHTML('beforeend',blk(...G[c][i]))}
+ await wait(400);s1.textContent=C1+'\n'+R1;await wait(700);await type(s2,C2,22);for(const b of cb){await wait(250);b.style.width=b.dataset.w+'%'}
  await wait(700);await type(s3,C3,30);await wait(500);s3.innerHTML=C3+'\n'+R3}
-const RI=['Requested','Searching','Accepted','Arriving','In progress','Completed'],ri=(i)=>{$('rst').textContent=RI[i];$('reta').textContent=i<2?'–':i<4?'3 min':'0 min';$('rfare').textContent=i===5?'₹40':'–'};
-async function ride(){await wait(1200);for(let i=0;i<LOG.length;i++){await wait(900);addLog(LOG[i]);ri(i);if(i===3){car.setAttribute('opacity',1);carAt(0)}if(i===4)await drive(2600)}}
-async function trip(){await wait(2600);for(const b of wb){await wait(220);b.style.width=b.dataset.h+'%'}await wait(500);wsc.textContent='86%'}
-const sreset=()=>{[s1,s2,s3].forEach(e=>e.textContent='');g0.innerHTML='';g1.innerHTML='';cb.forEach(b=>b.style.width='0');clog.innerHTML='';['rst','reta','rfare'].forEach(k=>$(k).textContent='–');car.setAttribute('opacity',0);wb.forEach(b=>b.style.width='0');wsc.textContent='–'};
-const sfinal=()=>{s1.textContent=C1+'\n'+R1;g0.innerHTML=G[0].map(x=>blk(...x)).join('');g1.innerHTML=G[1].map(x=>blk(...x)).join('');s2.textContent=C2;cb.forEach(b=>b.style.width=b.dataset.w+'%');s3.innerHTML=C3+'\n'+R3;LOG.forEach(addLog);ri(5);car.setAttribute('opacity',1);carAt(1);wb.forEach(b=>b.style.width=b.dataset.h+'%');wsc.textContent='86%'};
-if(still)sfinal();else (async()=>{while(true){sreset();await wait(500);await Promise.all([sched(),ride(),trip()]);await wait(4000)}})();}
+const RI=['Requested','Accepted','Arriving','Arriving','In progress','In progress','Completed'],RE=['–','2 min','2 min','here','4 min','4 min','–'],ri=i=>{$('rst').textContent=RI[i];$('reta').textContent=RE[i];$('rfare').textContent='₹35'};
+async function ride(){await wait(1200);for(let i=0;i<LOG.length;i++){await wait(950);addLog(LOG[i]);ri(i);if(i===2){car.setAttribute('opacity',1);carAt(0)}if(i===5)await drive(2800)}}
+const fl=t=>{ft.textContent=t};
+async function mem(){await wait(1500);fl('p = malloc(100)\npop from own list, no lock');
+ for(let i=0;i<8;i++){fc[i].classList.add('used');await wait(230)}await wait(350);fl('list empty\nfetch a batch from the central list');await wait(900);fc.forEach(c=>c.classList.remove('used'));await wait(900);
+ fl('p = malloc(100)\npop from own list, no lock');for(let i=0;i<5;i++){fc[i].classList.add('used');await wait(230)}await wait(300);
+ fl('free(p)\npush back on the same list');for(let i=4;i>=0;i--){fc[i].classList.remove('used');await wait(230)}await wait(300);for(const b of fb){b.style.width=b.dataset.w+'%';await wait(250)}}
+const sreset=()=>{[s1,s2,s3].forEach(e=>e.textContent='');g0.innerHTML='';g1.innerHTML='';cb.forEach(b=>b.style.width='0');clog.innerHTML='';['rst','reta','rfare'].forEach(k=>$(k).textContent='–');car.setAttribute('opacity',0);fb.forEach(b=>b.style.width='0');fc.forEach(c=>c.classList.remove('used'));fl('')};
+const sfinal=()=>{s1.textContent=C1+'\n'+R1;g0.innerHTML=G[0].map(x=>blk(...x)).join('');g1.innerHTML=G[1].map(x=>blk(...x)).join('');s2.textContent=C2;cb.forEach(b=>b.style.width=b.dataset.w+'%');s3.innerHTML=C3+'\n'+R3;LOG.forEach(addLog);ri(6);car.setAttribute('opacity',1);carAt(1);fb.forEach(b=>b.style.width=b.dataset.w+'%');fl('free(p)\npush back on the same list')};
+if(still)sfinal();else (async()=>{while(true){sreset();await wait(500);await Promise.all([sched(),ride(),mem()]);await wait(4000)}})();}
 
 // view switch
-const VIEW={ai:{led:"AI / ML ENGINEER · RAG · AGENTS · VERIFIED OUTPUTS · ",la:"AI and ML engineer: RAG, agents, verified outputs",disc:["AI AGENTS","RAG & RETRIEVAL","LLM EVALUATION","MACHINE LEARNING","FULL-STACK"],nav:"AI & ML Engineer · IIT Roorkee",dh:"Built to be checked",dl:"My rule for every system I ship: the AI reads, the code computes. LLMs find and explain, then deterministic checks verify every number, quote and equation before a person sees it.",wp:"Eight AI and ML projects, each with measured results, evaluation or test suites, not just demos. Switch to Software for my systems and full-stack work.",
- st:[['<span class="cnt" data-n="99.3" data-d="1">99.3</span>%','accuracy on auto-mapped columns'],['0.934','F1 on planted data errors'],['AIR <span class="cnt" data-n="6406">6406</span>','JEE Advanced'],['<span class="cnt" data-n="500">500</span>+','DSA problems solved']]},
- sde:{led:"SOFTWARE ENGINEER · C++ · SYSTEMS · REAL-TIME · FULL-STACK · ",la:"Software engineer: C++, systems, real-time, full-stack",disc:["SYSTEMS PROGRAMMING","BACKEND & APIS","REAL-TIME","FULL-STACK","TESTING"],nav:"Software Engineer · IIT Roorkee",dh:"Built to be correct",dl:"I care about correctness I can prove: deterministic simulations, property tests, sanitizers and typed APIs. Then I make the result pleasant to use.",wp:"Four engineering projects with systems programming, real-time apps, test suites and measured performance. Switch to AI / ML for eight more.",
- st:[['<span class="cnt" data-n="222">222</span>','test cases, clean under ASan, UBSan and TSan'],['35–85 ms','to schedule 10,000 processes'],['<span class="cnt" data-n="9">9</span>','scheduling policies on one engine'],['<span class="cnt" data-n="500">500</span>+','DSA problems solved']]}};
+const VIEW={ai:{led:"AI / ML ENGINEER · RAG · AGENTS · VERIFIED OUTPUTS · ",la:"AI and ML engineer: RAG, agents, verified outputs",disc:["AI AGENTS","RAG & RETRIEVAL","LLM EVALUATION","MACHINE LEARNING","FULL-STACK"],nav:"AI & ML Engineer · IIT Roorkee",dh:"Built to be checked",dl:"My rule for every system I ship: the AI reads, the code computes. LLMs find and explain, then deterministic checks verify every number, quote and equation before a person sees it.",wp:"Ten AI and ML projects, each with measured results, evaluation or test suites, not just demos. Switch to Software for my systems and full-stack work.",
+ st:[['8 / 8','quarters of security cover tied to the trustee'],['<span class="cnt" data-n="94.9" data-d="1">94.9</span>%','correct answers from a learned agent team, simulated'],['AIR <span class="cnt" data-n="6406">6406</span>','JEE Advanced'],['<span class="cnt" data-n="500">500</span>+','DSA problems solved']]},
+ sde:{led:"SOFTWARE ENGINEER · C++ · SYSTEMS · REAL-TIME · FULL-STACK · ",la:"Software engineer: C++, systems, real-time, full-stack",disc:["SYSTEMS PROGRAMMING","BACKEND & APIS","REAL-TIME","FULL-STACK","TESTING"],nav:"Software Engineer · IIT Roorkee",dh:"Built to be correct",dl:"I care about correctness I can prove: deterministic simulations, property tests, sanitizers and typed APIs. Then I make the result pleasant to use.",wp:"Five engineering projects with systems programming, real-time apps, test suites and measured performance. Switch to AI / ML for eight more.",
+ st:[['<span class="cnt" data-n="256">256</span>','test cases, clean under ASan, UBSan and TSan'],['2.5×','glibc malloc throughput, mixed sizes, 1 thread'],['<span class="cnt" data-n="14">14</span>','scheduling policies on one engine'],['<span class="cnt" data-n="500">500</span>+','DSA problems solved']]}};
 let curV='';
 const setView=(v,push)=>{if(!VIEW[v])v='ai';if(v===curV)return;curV=v;const c=VIEW[v];document.documentElement.dataset.view=v;
  $('ledt').innerHTML=`<span>${c.led}</span><span>${c.led}</span>`;$('led').setAttribute('aria-label',c.la);
