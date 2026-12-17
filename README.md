@@ -1,6 +1,6 @@
 # Keshav Dev Vashishtha — Portfolio
 
-Personal portfolio: AI / ML and software engineering projects, built as a single self-contained `index.html` (no build step).
+Personal portfolio: AI / ML and software engineering projects, built as a single `index.html` plus screenshots in `img/` (no build step).
 
 **Live:** https://kingdarklord15.github.io/portfolio/
 
@@ -9,4 +9,4 @@ Personal portfolio: AI / ML and software engineering projects, built as a single
 
 ## Edit
 
-Open `index.html` in any editor. Project data lives in the `const P=[` array near the bottom of the file; skills in `const SK=`; view text (badge, specialities, stats) in `const VIEW=`.
+Open `index.html` in any editor. Project data lives in the `const P=[` array near the bottom of the file; screenshots, charts and tables beside each project in `const V=`; skills in `const SK=`; view text (badge, specialities, stats) in `const VIEW=`.
